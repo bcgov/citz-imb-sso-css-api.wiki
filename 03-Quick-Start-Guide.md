@@ -21,8 +21,6 @@ import { getIntegration } from '@bcgov/citz-imb-sso-css-api';
 console.log(getIntegration());
 ```
 
-<br />
-
 ### `2. Add Environment Variables` 
 
 Add the required environment variables from the [Environment Variables] section.
