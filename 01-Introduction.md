@@ -26,7 +26,7 @@ The [CSS API Account] let's you interact with [CSS] Application for your SSO Int
 > It is developed and maintained by the [CITZ IMB Common Code] team, separate from the Common Hosted Single Sign-On ([CSS]) team.
 
 > [!TIP]
-> If you don't have an SSO integration or need help creating a [CSS API Account] check out [SSO Integration Settings].
+> If you don't have a [CSS API Account] check out [SSO Settings & CSS API Account].
 
 ---
 
@@ -56,4 +56,4 @@ The [CSS API Account] let's you interact with [CSS] Application for your SSO Int
 [NPM Package]: https://www.npmjs.com/package/@bcgov/citz-imb-sso-css-api
 [CITZ IMB Common Code]: mailto:citz.codemvp@gov.bc.ca?subject=SSO%20Packages%20Support
 [Purpose and Benefits of This Package]: https://github.com/bcgov/citz-imb-sso-css-api/wiki/Purpose-and-Benefits-of-This-Package
-[SSO Integration Settings]: https://github.com/bcgov/citz-imb-sso-css-api/wiki/11-SSO-Integration-Settings
+[SSO Settings & CSS API Account]: https://github.com/bcgov/citz-imb-sso-css-api/wiki/07-SSO-Settings-&-CSS-API-Account
