@@ -13,13 +13,9 @@
 - [Installing the Package](https://github.com/bcgov/citz-imb-sso-css-api/wiki/02-Installing-the-Package)
 - [Quick Start Guide](https://github.com/bcgov/citz-imb-sso-css-api/wiki/03-Quick-Start-Guide)
 - [Environment Variables](https://github.com/bcgov/citz-imb-sso-css-api/wiki/04-Environment-Variables)
-- [Protecting a Route](https://github.com/bcgov/citz-imb-sso-css-api/wiki/05-Protecting-a-Route)
-- [Getting User Information](https://github.com/bcgov/citz-imb-sso-css-api/wiki/06-Getting-User-Information)
-- [Initialization Options](https://github.com/bcgov/citz-imb-sso-css-api/wiki/07-Initialization-Options)
-- [Module Exports](https://github.com/bcgov/citz-imb-sso-css-api/wiki/08-Module-Exports)
-- [TypeScript Types](https://github.com/bcgov/citz-imb-sso-css-api/wiki/09-TypeScript-Types)
-- [Authentication Flow](https://github.com/bcgov/citz-imb-sso-css-api/wiki/10-Authentication-Flow)
-- [SSO Integration Settings](https://github.com/bcgov/citz-imb-sso-css-api/wiki/11-SSO-Integration-Settings)
+- [Module Exports](https://github.com/bcgov/citz-imb-sso-css-api/wiki/05-Module-Exports)
+- [TypeScript Types](https://github.com/bcgov/citz-imb-sso-css-api/wiki/06-TypeScript-Types)
+- [SSO Settings & CSS API Account](https://github.com/bcgov/citz-imb-sso-css-api/wiki/07-SSO-Settings-&-CSS-API-Account)
 
 <!-- Link References -->
 [CITZ IMB Common Code]: mailto:citz.codemvp@gov.bc.ca?subject=SSO%20Packages%20Support
