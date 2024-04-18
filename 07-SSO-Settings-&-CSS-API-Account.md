@@ -1,4 +1,4 @@
-# `SSO Settings & CSS Account`
+# `SSO Settings & CSS API Account`
 
 In order to use this package you must first have an SSO integration from the Common Hosted Single Sign-On ([CSS]) Service that is set up with a [CSS API Account].
 
