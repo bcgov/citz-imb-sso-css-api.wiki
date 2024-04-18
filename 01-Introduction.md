@@ -55,5 +55,4 @@ The [CSS API Account] let's you interact with [CSS] Application for your SSO Int
 [GitHub Repository]: https://github.com/bcgov/citz-imb-sso-css-api
 [NPM Package]: https://www.npmjs.com/package/@bcgov/citz-imb-sso-css-api
 [CITZ IMB Common Code]: mailto:citz.codemvp@gov.bc.ca?subject=SSO%20Packages%20Support
-[Purpose and Benefits of This Package]: https://github.com/bcgov/citz-imb-sso-css-api/wiki/Purpose-and-Benefits-of-This-Package
 [SSO Settings & CSS API Account]: https://github.com/bcgov/citz-imb-sso-css-api/wiki/07-SSO-Settings-&-CSS-API-Account
