@@ -47,4 +47,4 @@ type GitHubUserQuery = {
 
 [Return Home](https://github.com/bcgov/citz-imb-sso-css-api/wiki)  
 [Previous Page - Module Exports](https://github.com/bcgov/citz-imb-sso-css-api/wiki/05-Module-Exports)  
-[Next Page - SSO Settings](https://github.com/bcgov/citz-imb-sso-css-api/wiki/07-SSO-Settings)
+[Next Page - SSO Settings & CSS API Account](https://github.com/bcgov/citz-imb-sso-css-api/wiki/07-SSO-Settings-&-CSS-API-Account)
