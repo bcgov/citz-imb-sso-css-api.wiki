@@ -20,4 +20,4 @@ VERBOSE_DEBUG= # (optional) Set to 'true' to get extra details from DEBUG.
 
 [Return Home](https://github.com/bcgov/citz-imb-sso-css-api/wiki)  
 [Previous Page - Quick Start Guide](https://github.com/bcgov/citz-imb-sso-css-api/wiki/03-Quick-Start-Guide)  
-[Next Page - Protecting a Route](https://github.com/bcgov/citz-imb-sso-css-api/wiki/05-Protecting-a-Route)
+[Next Page - Module Exports](https://github.com/bcgov/citz-imb-sso-css-api/wiki/05-Module-Exports)
