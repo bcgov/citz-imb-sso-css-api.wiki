@@ -18,7 +18,7 @@ const { getIntegration } = require('@bcgov/citz-imb-sso-css-api');
 import { getIntegration } from '@bcgov/citz-imb-sso-css-api';
 
 // Log integration details.
-console.log(getIntegration());
+console.log(await getIntegration());
 ```
 
 ### `2. Add Environment Variables` 
